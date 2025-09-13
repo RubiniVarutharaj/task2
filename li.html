@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shapes Layout</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f5f8;
+    }
+
+    .container {
+      position: relative;
+      width: 800px;
+      height: 300px;
+    }
+
+    .card {
+      position: absolute;
+      border: 1px solid #888;
+      border-radius: 8px;
+      width: 300px;
+      height: 180px;
+      background: transparent;
+    }
+
+    /* Left card */
+    .card.left {
+      left: 0;
+      top: 60px;
+    }
+    .left .circle {
+      width: 120px;
+      height: 120px;
+      border: 1px solid #888;
+      border-radius: 50%;
+      position: absolute;
+      top: 20px;
+      left: 20px;
+    }
+    .left .rect {
+      width: 90px;
+      height: 90px;
+      border: 1px solid #888;
+      position: absolute;
+      top: 40px;
+      left: 160px;
+      border-radius: 6px;
+    }
+
+    /* Center card */
+    .card.center {
+      left: 250px;
+      top: 0;
+      width: 300px;
+      height: 200px;
+    }
+    .center .circle {
+      width: 80px;
+      height: 80px;
+      border: 1px solid #888;
+      border-radius: 50%;
+      position: absolute;
+      top: -40px;
+      left: 110px;
+    }
+    .center .rect {
+      width: 260px;
+      height: 80px;
+      border: 1px solid #888;
+      position: absolute;
+      top: 60px;
+      left: 20px;
+      border-radius: 10px;
+    }
+
+    /* Right card */
+    .card.right {
+      right: 0;
+      top: 60px;
+    }
+    .right .circle {
+      width: 80px;
+      height: 80px;
+      border: 1px solid #888;
+      border-radius: 50%;
+      position: absolute;
+      top: 40px;
+      right: 20px;
+    }
+    .right .rect {
+      width: 160px;
+      height: 100px;
+      border: 1px solid #888;
+      position: absolute;
+      top: 40px;
+      left: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card left">
+      <div class="circle"></div>
+      <div class="rect"></div>
+    </div>
+    <div class="card center">
+      <div class="circle"></div>
+      <div class="rect"></div>
+    </div>
+    <div class="card right">
+      <div class="rect"></div>
+      <div class="circle"></div>
+    </div>
+  </div>
+</body>
+</html>

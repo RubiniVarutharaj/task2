@@ -1,0 +1,66 @@
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f4f7;
+            margin: 0;
+        }
+        .container {
+            position: relative;
+            width: 800px;
+            height: 300px;
+        }
+        .shape {
+            position: absolute;
+            border: 2px solid oklab(59.516999999999996% 0.23518 -0.12604);
+            border-radius: 10px;
+            box-sizing: border-box;
+            background-color: transparent;
+        }
+        .rectangle-1 {
+            width: 250px;
+            height: 150px;
+            top: 75px;
+            left: 50px;
+        }
+        .circle-1 {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            top: 90px;
+            left: 65px;
+        }
+        .square-1 {
+            width: 90px;
+            height: 90px;
+            top: 90px;
+            left: 170px;
+        }
+        .rectangle-2 {
+            width: 350px;
+            height: 170px;
+            top: 65px;
+            left: 220px;
+        }
+        
+
+        .rectangle-4 {
+            width: 250px;
+            height: 150px;
+            top: 75px;
+            left: 520px;
+        }
+        .square-2 {
+            width: 140px;
+            height: 90px;
+            top: 90px;
+            left: 540px;
+        }
+        .circle-3 {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            top: 85px;
+            left: 700px;
+        }
